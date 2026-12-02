@@ -1,0 +1,9 @@
+*
+!Dockerfile
+!backend/
+!backend/**
+!runtime/
+!runtime/**
+**/__pycache__
+**/*.pyc
+**/.env
